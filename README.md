@@ -33,15 +33,11 @@ Remove a bird from a pond and its wake should disappear too. **Chain-of-World (C
 
 https://github.com/user-attachments/assets/10bf15b7-a723-4a61-bbf0-afb9fafd5852
 
-Watch the snow scatter on impact.
-
 ### Removal · Heron
 
 *Remove the heron and its reflection.*
 
 https://github.com/user-attachments/assets/a25ffc89-3d25-4dce-99ab-a8e6521346b2
-
-The wake fades while the reflections of the reeds remain.
 
 ## Method
 
