@@ -27,23 +27,23 @@ Remove a bird from a pond and its wake should disappear too. **Chain-of-World (C
 
 **Left: Original video** &nbsp; · &nbsp; **Right: AI-generated edit by Chain-of-World using MiniMax H3**
 
-Select either preview to open the full comparison video.
+Press play to compare the original and edited videos side by side.
 
 ### Addition · Pinecone
 
 *Drop a pinecone and let it slide off the leaf.*
 
-[![A pinecone strikes a snow-covered leaf and slips off](assets/demos/pinecone.gif)](assets/demos/pinecone.mp4)
+https://github.com/user-attachments/assets/10bf15b7-a723-4a61-bbf0-afb9fafd5852
 
-[▶ Watch the full comparison (MP4, 8 s)](assets/demos/pinecone.mp4) &nbsp; · &nbsp; Watch the snow scatter on impact.
+Watch the snow scatter on impact.
 
 ### Removal · Heron
 
 *Remove the heron and its reflection.*
 
-[![Heron removal with a comparison of the water surface](assets/demos/heron.gif)](assets/demos/heron.mp4)
+https://github.com/user-attachments/assets/a25ffc89-3d25-4dce-99ab-a8e6521346b2
 
-[▶ Watch the full comparison (MP4, 8 s)](assets/demos/heron.mp4) &nbsp; · &nbsp; The wake fades while the reflections of the reeds remain.
+The wake fades while the reflections of the reeds remain.
 
 ## Method
 
