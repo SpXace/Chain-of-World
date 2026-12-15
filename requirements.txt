@@ -1,0 +1,10 @@
+torch
+torchvision
+transformers==5.13.0
+accelerate
+safetensors
+numpy
+pillow
+imageio[ffmpeg]
+diffsynth[audio]==2.1.7
+huggingface_hub
