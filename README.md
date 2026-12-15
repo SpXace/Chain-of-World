@@ -27,8 +27,6 @@ Remove a bird from a pond and its wake should disappear too. **Chain-of-World (C
 
 **Left: Original video** &nbsp; · &nbsp; **Right: AI-generated edit by Chain-of-World using MiniMax H3**
 
-Press play to compare the original and edited videos side by side.
-
 ### Addition · Pinecone
 
 *Drop a pinecone and let it slide off the leaf.*
